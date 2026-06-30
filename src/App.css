@@ -1,0 +1,9 @@
+/* ============================================
+   App Layout — Clean background for widget only
+   ============================================ */
+
+.app-container {
+  min-height: 100vh;
+  background: var(--color-black);
+  position: relative;
+}
